@@ -2,15 +2,27 @@ using UnityEngine;
 
 public class V3CanvasManagerReciver_Script : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] GameObject CanvasManager;
+    [SerializeField] V3CanvasManager_Script V3CanvasManager_Script;
+
+    private void Start()
     {
-        
+        CanvasManager = GameObject.Find("CanvasManager");
+        V3CanvasManager_Script = V3CanvasManager_Script.GetComponent<V3CanvasManager_Script>();
+
+    }
+    public void OpenP1()
+    {
+        V3CanvasManager_Script.OpenP1();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void OpenP2()
     {
-        
+        V3CanvasManager_Script.OpenP2();
+    }
+
+    public void OpenP3()
+    {
+        V3CanvasManager_Script.OpenP3();
     }
 }
