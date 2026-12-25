@@ -8,7 +8,7 @@ public class V3RecycleSpawner_Script : MonoBehaviour
     [SerializeField] private GameObject spawnPoint;
     public int trashAmountOS = 0;
     [SerializeField] int clickCount = 0;
-    [SerializeField] InventoryManager_Script inventoryManager;
+    [SerializeField] V3InventoryManager_Script InventoryManager_S;
 
     void Start()
     {
@@ -19,7 +19,7 @@ public class V3RecycleSpawner_Script : MonoBehaviour
 
     public void SetClickCount()
     {
-        clickCount = inventoryManager.trashInInventory;
+        clickCount = InventoryManager_S.trashInInventory;
     }
 
 

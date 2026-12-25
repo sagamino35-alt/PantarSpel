@@ -6,8 +6,10 @@ public class V3CanvasManager_Script : MonoBehaviour
     [SerializeField] GameObject gameP2Recycle;
     [SerializeField] GameObject gameP3Shop;
 
-    [SerializeField] V3RecycleSpawner_Script V3spawnerScript;
-    [SerializeField] Score_Script scoreScript;
+    [SerializeField] V3RecycleSpawner_Script RecycleSpawner_S;
+    [SerializeField] V3InventoryManager_Script InventoryManager_S;
+
+    [SerializeField] V3TrashLeft_Script TrashLeft_txt;
 
     private void Start()
     {
@@ -34,8 +36,7 @@ public class V3CanvasManager_Script : MonoBehaviour
         gameP2Recycle.SetActive(true);
         gameP3Shop.SetActive(false);
 
-        scoreScript.UpdateCount();
-        V3spawnerScript.SetClickCount();
+        
 
 
         HideCursor();

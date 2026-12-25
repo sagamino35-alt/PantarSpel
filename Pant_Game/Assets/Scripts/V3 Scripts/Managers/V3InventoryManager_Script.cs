@@ -6,10 +6,14 @@ public class V3InventoryManager_Script : MonoBehaviour
     public int totalInventorySlots;
     public int trashInInventory;
 
-    [SerializeField] Shop_Script Shop_Script;
+    [SerializeField] V3ShopManager_Script ShopManager_Script;
 
 
-    public TextMeshProUGUI CollectText;
+    public TextMeshProUGUI CollectedTrashFG_txt;
+    public TextMeshProUGUI TrashLeftRG_txt;
+
+
+
     public int redBottleCount = 0;
     public int greenBottleCount = 0;
     public int blueBottleCount = 0;
@@ -26,7 +30,7 @@ public class V3InventoryManager_Script : MonoBehaviour
     public void BagUpgrade1()
     {
         //Says to shop_script to execute code
-        if (Shop_Script.bagUpgrade1 == true)
+        if (ShopManager_Script.bagUpgrade1 == true)
         {
             totalInventorySlots += 15;
         }
@@ -40,6 +44,9 @@ public class V3InventoryManager_Script : MonoBehaviour
 
     void Update()
     {
-        CollectText.text = "Burkar samlade: " + trashInInventory.ToString();
+        CollectedTrashFG_txt.text = "Burkar samlade: " + trashInInventory.ToString();
     }
+
+    
+
 }

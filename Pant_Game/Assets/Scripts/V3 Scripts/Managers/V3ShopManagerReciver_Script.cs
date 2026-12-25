@@ -2,15 +2,27 @@ using UnityEngine;
 
 public class V3ShopManagerReciver_Script : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] V3ShopManager_Script ShopManager_S;
+    [SerializeField] GameObject ShopManager;
     void Start()
     {
-        
+        ShopManager = GameObject.Find("ShopManager");
+        ShopManager_S = ShopManager.GetComponent<V3ShopManager_Script>();
     }
 
     // Update is called once per frame
-    void Update()
+    public void BagUpgradeButton()
     {
-        
+        ShopManager_S.BagUpgradeButton();
+    }
+
+    public void HandUpgradeButton()
+    {
+        ShopManager_S.HandUpgradeButton();
+    }
+
+    public void FoodButton()
+    {
+        ShopManager_S.FoodButton();
     }
 }
